@@ -1,4 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Required for Google Sign-In and profile image loading in release builds. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Required on Android 13+ so Firebase Cloud Messaging can show push alerts. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <application
         android:label="automated_mail_system"
         android:name="${applicationName}"

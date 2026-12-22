@@ -1,12 +1,12 @@
 {
-    "name": "automated_mail_system",
-    "short_name": "automated_mail_system",
+    "name": "AutoMail",
+    "short_name": "AutoMail",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#F4F7FB",
+    "theme_color": "#1F5FBF",
+    "description": "A secure Gmail workspace with scheduling, templates, reminders and Supabase-backed sync.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
